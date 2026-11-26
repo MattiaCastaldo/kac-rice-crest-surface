@@ -2,7 +2,7 @@
 
 This repository contains the code of the numerical section of the paper
 
-> **Kac–Rice formulas for directional extrema of transformed Gaussian random fields, with an application to sea-wave crests**
+> **Kac-Rice formulas for directional extrema of transformed Gaussian random fields, with an application to sea-wave crests**
 > (in preparation for *Bernoulli*).
 
 The paper studies a transformed field $W = g(Z)$, where $Z$ is a smooth Gaussian random field and $g$ is a smooth function.
